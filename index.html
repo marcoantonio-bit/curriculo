@@ -37,17 +37,17 @@
         }
 
         .photo-section {
-            height: 350px;
+            height: 310px;
             background: #f0f0f0;
             display: flex;
             align-items: center;
             justify-content: center;
-            padding: 30px;
+            padding: 25px;
         }
 
         .profile-photo {
-            width: 250px;
-            height: 250px;
+            width: 230px;
+            height: 230px;
             object-fit: cover;
             border-radius: 8px;
             border: 2px solid #87ceeb;
@@ -56,41 +56,42 @@
 
         .name-section {
             background: #1e3d72;
-            padding: 50px 40px;
+            padding: 40px 35px;
             text-align: left;
         }
 
         .name {
-            font-size: 48px;
+            font-size: 40px;
             font-weight: bold;
-            line-height: 0.9;
-            margin-bottom: 15px;
-            letter-spacing: 2px;
+            line-height: 0.95;
+            margin-bottom: 12px;
+            letter-spacing: 1.5px;
         }
 
         .profession {
-            font-size: 14px;
+            font-size: 13px;
             color: #87ceeb;
             text-transform: uppercase;
             letter-spacing: 1px;
-            font-weight: 300;
+            font-weight: 400;
+            line-height: 1.3;
         }
 
         .left-content {
-            padding: 40px;
+            padding: 35px;
             flex: 1;
         }
 
         .left-section {
-            margin-bottom: 45px;
+            margin-bottom: 35px;
         }
 
         .left-title {
-            font-size: 16px;
+            font-size: 15px;
             font-weight: bold;
             color: #87ceeb;
             text-transform: uppercase;
-            margin-bottom: 20px;
+            margin-bottom: 14px;
             letter-spacing: 1px;
         }
 
@@ -100,8 +101,27 @@
             text-align: justify;
         }
 
+        .soft-skills-list {
+            list-style: none;
+            font-size: 12px;
+            line-height: 1.6;
+        }
+
+        .soft-skills-list li {
+            margin-bottom: 6px;
+            padding-left: 14px;
+            position: relative;
+        }
+
+        .soft-skills-list li::before {
+            content: "▪";
+            color: #87ceeb;
+            position: absolute;
+            left: 0;
+        }
+
         .contact-info {
-            font-size: 11px;
+            font-size: 11.5px;
             line-height: 1.6;
         }
 
@@ -112,71 +132,56 @@
 
         .right-column {
             width: 65%;
-            padding: 50px;
+            padding: 40px 45px;
             background: white;
         }
 
         .right-section {
-            margin-bottom: 45px;
+            margin-bottom: 32px;
         }
 
         .section-header {
             background: #2c5aa0;
             color: white;
-            padding: 12px 20px;
-            margin-bottom: 20px;
-            font-size: 14px;
+            padding: 10px 18px;
+            margin-bottom: 16px;
+            font-size: 13.5px;
             font-weight: bold;
             text-transform: uppercase;
             letter-spacing: 1px;
         }
 
-        .job-item, .education-item {
-            margin-bottom: 35px;
+        .job-item, .education-item, .project-item {
+            margin-bottom: 20px;
         }
 
-        .job-title, .degree-title {
-            color: #4db8d8;
-            font-size: 16px;
+        .job-title, .degree-title, .project-title {
+            color: #2c5aa0;
+            font-size: 15px;
             font-weight: bold;
             margin-bottom: 3px;
         }
 
-        .company-info, .institution-info {
-            font-size: 12px;
-            color: #666;
-            margin-bottom: 10px;
-        }
-
-        .job-description, .education-description {
-            font-size: 11px;
-            color: #333;
-            line-height: 1.5;
-        }
-
-        .job-description ul, .education-description ul {
-            padding-left: 20px;
-            margin-top: 8px;
-        }
-
-        .job-description li, .education-description li {
-            margin-bottom: 5px;
-        }
-
-        .references-item {
-            margin-bottom: 20px;
-            font-size: 11px;
-            line-height: 1.4;
-        }
-
-        .reference-name {
+        .company-info, .institution-info, .project-tech {
+            font-size: 11.5px;
+            color: #555;
             font-weight: bold;
-            color: #333;
+            margin-bottom: 8px;
         }
 
-        .reference-position {
-            color: #666;
-            font-style: italic;
+        .job-description, .education-description, .project-description {
+            font-size: 11.5px;
+            color: #333;
+            line-height: 1.45;
+        }
+
+        .job-description ul, .education-description ul, .project-description ul {
+            padding-left: 18px;
+            margin-top: 6px;
+        }
+
+        .job-description li, .education-description li, .project-description li {
+            margin-bottom: 4px;
         }
 
         @media print {
@@ -188,6 +193,10 @@
                 width: 100%;
                 min-height: 100vh;
             }
+            @page {
+                size: letter;
+                margin: 0;
+            }
         }
 
         @media (max-width: 768px) {
@@ -196,11 +205,7 @@
                 width: 100%;
             }
             
-            .left-column {
-                width: 100%;
-            }
-            
-            .right-column {
+            .left-column, .right-column {
                 width: 100%;
             }
         }
@@ -215,30 +220,35 @@
 
             <div class="name-section">
                 <h1 class="name">MARCO<br>ANTONIO<br>CANUTO<br>DE LA CRUZ</h1>
-                <p class="profession">Ingeniería en Tecnologías de la Información e Innovación Digital</p>
+                <p class="profession">Candidato a Estadía TSU en Desarrollo de Software Multiplataforma</p>
             </div>
             
             <div class="left-content">
                 <div class="left-section">
-                    <h2 class="left-title">Datos Profesionales</h2>
+                    <h2 class="left-title">Perfil Profesional</h2>
                     <p class="profile-text">
-                        Estudiante de Ingeniería en Tecnologías de la Información e Innovación Digital con certificación CISCO. Especializado en desarrollo de software y sistemas de red con enfoque en soluciones tecnológicas innovadoras y escalables.
+                        Estudiante de 5.º cuatrimestre de la Licenciatura en Ingeniería en Tecnologías de la Información e Innovación Digital en busca de estadía profesional para obtener el grado de TSU en Desarrollo de Software Multiplataforma. Enfocado en el desarrollo web y móvil, diseño de bases de datos relacionales, calidad de software y administración ágil en entornos Linux.
                     </p>
                 </div>
 
                 <div class="left-section">
-                    <h2 class="left-title">Acerca de mí</h2>
-                    <p class="profile-text">
-                        Tengo 20 años, nací el 22 de diciembre de 2004. Actualmente estoy estudiando Ingeniería en Tecnologías de la Información e Innovación Digital y también trabajo en una barbería de sabado a domingo, donde desarrollo habilidades de atención al cliente, responsabilidad y trabajo en equipo.
-                    </p>
+                    <h2 class="left-title">Competencias Clave</h2>
+                    <ul class="soft-skills-list">
+                        <li>Trabajo en equipo y liderazgo colaborativo</li>
+                        <li>Manejo ágil de entornos Linux y Windows</li>
+                        <li>Resolución lógica y depuración de código</li>
+                        <li>Comunicación efectiva y capacitación técnica</li>
+                        <li>Aprendizaje autodidacta y adaptabilidad</li>
+                    </ul>
                 </div>
 
                 <div class="left-section">
-                    <h2 class="left-title">Contáctame</h2>
+                    <h2 class="left-title">Contacto</h2>
                     <div class="contact-info">
                         <p><strong>Teléfono:</strong> 720-361-0206</p>
-                        <p><strong>Ubicación:</strong> San Felipe del Progreso, Estado de México</p>
+                        <p><strong>Ubicación:</strong> San Felipe del Progreso / Atlacomulco, Estado de México</p>
                         <p><strong>Email:</strong> marcoantoniocanuto771@gmail.com</p>
+                        <p><strong>GitHub:</strong> github.com/tu-usuario</p>
                     </div>
                 </div>
             </div>
@@ -246,30 +256,15 @@
 
         <div class="right-column">
             <div class="right-section">
-                <div class="section-header">Trayectoria Académica</div>
+                <div class="section-header">Formación Académica</div>
                 
                 <div class="education-item">
-                    <h3 class="degree-title">Universidad Politécnica de Atlacomulco</h3>
-                    <p class="institution-info">Ingeniería en Tecnologías de la Información e Innovación Digital | En curso</p>
+                    <h3 class="degree-title">Universidad Politécnica de Atlacomulco (UPA)</h3>
+                    <p class="institution-info">Licenciatura en Ingeniería en Tecnologías de la Información e Innovación Digital | 2024 – Actualidad (5.º Cuatrimestre concluido)</p>
                     <div class="education-description">
                         <ul>
-                            <li>Especialización en desarrollo de software y sistemas</li>
-                            <li>Proyectos de innovación tecnológica</li>
-                            <li>Formación integral en tecnologías emergentes</li>
-                            <li>Desarrollo de competencias técnicas y profesionales</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="education-item">
-                    <h3 class="degree-title">Certificación CISCO</h3>
-                    <p class="institution-info">CISCO Systems | Certificación completada</p>
-                    <div class="education-description">
-                        <ul>
-                            <li>Especialización en redes y comunicaciones</li>
-                            <li>Configuración y administración de equipos CISCO</li>
-                            <li>Protocolos de red y seguridad</li>
-                            <li>Solución de problemas de conectividad</li>
+                            <li><strong>Salida lateral:</strong> Técnico Superior Universitario (TSU) en Desarrollo de Software Multiplataforma (6.º cuatrimestre - Estadía).</li>
+                            <li><strong>Formación destacada:</strong> Desarrollo de Aplicaciones Móviles, Aplicaciones Web Orientadas a Servicios, Bases de Datos Avanzadas, Estructura de Datos, Programación Orientada a Objetos, Análisis y Diseño de Software, Estándares y Métricas de Calidad (ISO/IEC 25010) y Conmutación y Enrutamiento de Redes.</li>
                         </ul>
                     </div>
                 </div>
@@ -279,37 +274,86 @@
                 <div class="section-header">Habilidades Técnicas</div>
                 
                 <div class="job-item">
-                    <h3 class="job-title">Lenguajes de Programación</h3>
+                    <h3 class="job-title">Desarrollo Web y Móvil</h3>
                     <div class="job-description">
-                        <p><strong>Principales:</strong> Java, Python, JavaScript, HTML/CSS, SQL</p>
-                        <p><strong>Frameworks y tecnologías:</strong> Git, Visual Studio Code, MySQL, Linux, Windows Server</p>
+                        <p><strong>Frontend y Móvil:</strong> HTML5, CSS3, JavaScript, jQuery, Bootstrap, Dart y Flutter.</p>
+                        <p><strong>Backend y Arquitectura:</strong> PHP (arquitectura MVC, CodeIgniter 4), Python, Java, C++, consumo e integración de APIs y servicios web.</p>
                     </div>
                 </div>
 
                 <div class="job-item">
-                    <h3 class="job-title">Sistemas y Redes</h3>
+                    <h3 class="job-title">Bases de Datos y Calidad de Software</h3>
                     <div class="job-description">
-                        <p><strong>Redes:</strong> CISCO Networking, TCP/IP, configuración de routers y switches</p>
-                        <p><strong>Sistemas operativos:</strong> Linux (Ubuntu, CentOS), Windows Server, administración de servicios</p>
+                        <p><strong>Gestores y Modelado:</strong> MySQL, MariaDB, PostgreSQL, diseño relacional, integridad referencial, transacciones y phpMyAdmin.</p>
+                        <p><strong>Ingeniería de Software:</strong> Control de versiones con Git/GitHub, documentación técnica y evaluación de calidad bajo estándares ISO/IEC 25010.</p>
                     </div>
                 </div>
 
                 <div class="job-item">
-                    <h3 class="job-title">Herramientas y Software</h3>
+                    <h3 class="job-title">Sistemas Operativos, Redes y Soporte</h3>
                     <div class="job-description">
-                        <p><strong>Oficina:</strong> Microsoft Office Suite (Word, Excel, PowerPoint, Access)</p>
-                        <p><strong>Desarrollo:</strong> Visual Studio Code, Eclipse, NetBeans, MySQL Workbench</p>
+                        <p><strong>Entornos:</strong> Linux (uso ágil en terminal, gestión de particiones y entornos virtualizados en VirtualBox), Windows y servidores locales (XAMPP).</p>
+                        <p><strong>Redes y Mantenimiento:</strong> Fundamentos de redes, direccionamiento IP/MAC, protocolos de comunicación, diagnóstico y mantenimiento preventivo/correctivo de equipos.</p>
                     </div>
                 </div>
             </div>
 
             <div class="right-section">
-                <div class="section-header">Experiencia Laboral</div>
+                <div class="section-header">Proyectos Académicos y Tecnológicos</div>
+
+                <div class="project-item">
+                    <h3 class="project-title">Sistema Web de Gestión Bibliotecaria Comunitaria</h3>
+                    <p class="project-tech">PHP | MySQL | HTML5, CSS3, JavaScript | Estándares ISO/IEC 25010</p>
+                    <div class="project-description">
+                        <ul>
+                            <li>Desarrollo full-stack de una plataforma web para administración de inventario de libros, registro de usuarios, control de préstamos y paneles diferenciados para administrador y lector.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="project-item">
+                    <h3 class="project-title">Aplicación Web Modular de Control Escolar y Roles</h3>
+                    <p class="project-tech">PHP (MVC) | MySQL | jQuery | Bootstrap</p>
+                    <div class="project-description">
+                        <ul>
+                            <li>Implementación de autenticación multi-nivel (administradores, docentes, alumnos y caja), operaciones CRUD de perfiles y selectores dinámicos en cascada.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="project-item">
+                    <h3 class="project-title">Aplicación Móvil de Cronómetro y Temporizador</h3>
+                    <p class="project-tech">Dart | Flutter | Gestión de Estado (ChangeNotifier)</p>
+                    <div class="project-description">
+                        <ul>
+                            <li>Desarrollo de interfaz móvil multiplataforma con controles circulares personalizados y manejo eficiente del ciclo de vida y estado de la aplicación.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="right-section">
+                <div class="section-header">Experiencia y Servicio Social</div>
                 
-                <div class="references-item">
-                    <p class="reference-name">Barbería </p>
-                    <p class="reference-position">Barbero y Asistente | 2022 - Actualidad</p>
-                    <p class="reference-position">Atención al cliente, manejo de agenda, asesoramiento en estilos y cortes de cabello, y trabajo en equipo.</p>
+                <div class="job-item">
+                    <h3 class="job-title">Prestador de Servicio Social e Instructor de Cómputo</h3>
+                    <p class="company-info">Biblioteca Pública Comunitaria | Mayo 2026 – Noviembre 2026 (480 horas)</p>
+                    <div class="job-description">
+                        <ul>
+                            <li>Impartición de talleres prácticos de computación básica, lógica de programación (PSeInt), herramientas ofimáticas, diseño digital y simulación de circuitos.</li>
+                            <li>Mantenimiento preventivo y correctivo de equipos de cómputo e infraestructura del laboratorio digital.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="job-item">
+                    <h3 class="job-title">Soporte Técnico Independiente</h3>
+                    <p class="company-info">Servicios freelance | 2024 – Actualidad</p>
+                    <div class="job-description">
+                        <ul>
+                            <li>Diagnóstico de software, instalación de sistemas operativos (Windows/Linux), configuración de particiones, respaldo de información y optimización de equipos.</li>
+                        </ul>
+                    </div>
                 </div>
             </div>
         </div>
